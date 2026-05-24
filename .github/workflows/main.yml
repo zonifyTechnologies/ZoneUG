@@ -1,0 +1,16 @@
+            - name: eas-build-action
+  # You may pin to the exact commit or the version.
+  # uses: PlatanoLabs/eas-build-action@f888280737f162818c3e1a2816b89ca74d6a1882
+  uses: PlatanoLabs/eas-build-action@v0.1.1
+  with:
+    # The Expo token to use for the build.
+    expo-token: 
+    # The platform to build for.
+    platform: 
+    # The profile to build for.
+    profile: 
+    # Disable ccache for the build.
+    disable-ccache: # optional, default is false
+    # The working directory for the build.
+    working-directory: # optional, default is .
+          
